@@ -2,7 +2,7 @@
 
 A console application for running a single car-rental branch: registering customers, renting and returning cars, charging overdue fees and keeping each customer's rental history. Built as part of the Digital Egypt Pioneers Initiative (DEPI) Full-Stack .NET track.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white) [![tests](https://github.com/YoussefAshrafCS1/Car-Rental-System/actions/workflows/tests.yml/badge.svg)](https://github.com/YoussefAshrafCS1/Car-Rental-System/actions/workflows/tests.yml)
 
 ## Features
 
@@ -36,6 +36,14 @@ dotnet run --project "Car Rental System.csproj"
 ```
 
 Or open `Car Rental System.sln` in Visual Studio and press F5.
+
+## Tests
+
+The rental rules are covered by xUnit tests in `tests/CarRental.Tests`: availability and status changes, the 14-day due date, overdue fees, customer registration and validation, and lookups. GitHub Actions runs them on every push.
+
+```bash
+dotnet test tests/CarRental.Tests/CarRental.Tests.csproj
+```
 
 ## Menu
 

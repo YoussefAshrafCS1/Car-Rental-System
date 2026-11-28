@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37516.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Car Rental System", "Car Rental System.csproj", "{1E151AF5-225E-4009-B991-032A33295E75}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarRental.Tests", "tests\CarRental.Tests\CarRental.Tests.csproj", "{6B2E2C1A-4D7F-4E8B-9C3A-2F5D8E1B7A40}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{1E151AF5-225E-4009-B991-032A33295E75}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1E151AF5-225E-4009-B991-032A33295E75}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1E151AF5-225E-4009-B991-032A33295E75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B2E2C1A-4D7F-4E8B-9C3A-2F5D8E1B7A40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B2E2C1A-4D7F-4E8B-9C3A-2F5D8E1B7A40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B2E2C1A-4D7F-4E8B-9C3A-2F5D8E1B7A40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B2E2C1A-4D7F-4E8B-9C3A-2F5D8E1B7A40}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
